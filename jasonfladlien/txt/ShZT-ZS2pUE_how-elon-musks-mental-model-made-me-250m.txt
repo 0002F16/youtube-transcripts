@@ -1,0 +1,613 @@
+How Elon Musk’s Mental Model Made Me $250M
+https://www.youtube.com/watch?v=ShZT-ZS2pUE
+Language: English (auto-generated) (en)
+Generated: yes
+
+[00:00] Moscow, 2001. A 30-year-old Silicon
+[00:02] Valley businessman walks into a
+[00:04] boardroom wanting to buy decommissioned
+[00:06] Soviet intercontinental ballistic
+[00:08] missiles. He's got this radical idea,
+[00:10] and if the price is just right, he might
+[00:12] alter the entire world. The Russian
+[00:14] officials sit across from him. These are
+[00:16] serious men. Some who've spent their
+[00:18] entire lives creating weapons that are
+[00:20] capable of ending civilization. And
+[00:22] here's this dude trying to buy their
+[00:24] used missiles and buy them on the cheap.
+[00:26] But he can't because it's like $8
+[00:28] million per missile. So, on the flight
+[00:30] back home, he opens up a spreadsheet and
+[00:32] he asks himself, "What do these missiles
+[00:34] actually cost in terms of their raw
+[00:36] materials?" We're talking aluminum,
+[00:38] titanium, carbon fiber, copper, lithium.
+[00:40] He pulls up their prices on the London
+[00:42] Metal Exchange and he adds them all up
+[00:43] and it turns out if you just bought it
+[00:46] raw, it would cost only 2% of the $8
+[00:48] million
+[00:49] that the Russians wanted to charge him.
+[00:51] Armed with this insight, this man
+[00:53] launched a new company that's currently
+[00:55] worth $200 billion
+[00:57] in an industry where he had no previous
+[00:59] experience, in an industry that only
+[01:01] governments had previously worked in,
+[01:03] and he did all this part-time while also
+[01:05] building two other multi-billion dollar
+[01:07] companies. The man, of course, is Elon
+[01:09] Musk. The technology is rockets, and the
+[01:11] company is SpaceX. Elon's edge was a
+[01:14] specific thinking tool called a mental
+[01:16] model, and it changed everything. Today,
+[01:19] I'm going to break that specific mental
+[01:20] model down to you along with several
+[01:23] others that he and many billionaires use
+[01:25] to win bigger, faster, and more
+[01:28] consistently than anyone else. My name
+[01:30] is Jason Fladlien. I'm the best-selling
+[01:32] author of the book One to Many. I've
+[01:33] done launches that have hit $9.8 million
+[01:35] in eight days. I've done others that
+[01:37] have crushed $57 million plus in just
+[01:40] 226 days, and I've consulted for people
+[01:42] like Alex Hormozi and with companies
+[01:44] like Zoom. And I've spent the better
+[01:46] part of two decades sitting across from
+[01:48] some of the highest performing business
+[01:50] owners on planet Earth trying to figure
+[01:53] out just one simple thing. What are the
+[01:55] mental models that they use that force
+[01:57] millions of dollars into their pockets?
+[01:59] And I have the answer, and I'll share it
+[02:01] with you in this video. First though,
+[02:04] what is a mental model? This is a map of
+[02:06] my hometown, Muscatine, Iowa. It doesn't
+[02:09] show all of Muscatine, and it doesn't
+[02:11] have many details like, you know, where
+[02:13] I got my first kiss, but it does
+[02:15] represent Muscatine to some extent. This
+[02:18] map is useful in some circumstances, but
+[02:20] it would get you lost in others. And
+[02:22] that's how most businesses operate. They
+[02:25] have an incomplete map, aka a model,
+[02:28] with too few details in some areas and
+[02:30] too many details on the things that
+[02:32] don't matter. Now, the best mental
+[02:34] models have only the important details
+[02:36] and nothing else. Like, take growing a
+[02:39] business for example. If you put 117
+[02:42] different ways that you could grow a
+[02:43] business on a piece of paper, you would
+[02:45] get overwhelmed. And it's not even
+[02:46] necessary because, believe it or not,
+[02:48] there are only three ways to grow a
+[02:50] business. Jay Abraham has already
+[02:52] figured this out with his business
+[02:54] growth mental model, and here are the
+[02:56] three ways. The first way is you get
+[02:58] more customers. The second way is you
+[03:00] get them to spend more, and the third
+[03:02] way is you get them to spend more often,
+[03:04] and that's it. So, if you're a
+[03:05] consultant, and Jay Abraham himself has
+[03:07] literally paid me for consulting, then
+[03:09] this model can be useful for you to
+[03:11] share with your clients. In fact, it was
+[03:13] the first mental model I used to close
+[03:15] my first client. Easter Sunday. Guy's
+[03:18] name was Mark. Just bought a flooring
+[03:19] store and was considering hiring me to
+[03:21] help him with the marketing. So, I went
+[03:23] to his house to close the deal, but it
+[03:25] wasn't going very well because, at the
+[03:26] time, I couldn't sell my way out of a
+[03:28] paper bag. Then I broke out a notebook
+[03:31] and I said, "Mark, check it out. Let's
+[03:32] run some numbers." And I drew out a grid
+[03:35] that looked like this, and I said,
+[03:37] "Mark, the only way to grow your
+[03:38] business is to have more customers, have
+[03:41] them purchase more often, and or at
+[03:43] higher amounts." And then I started
+[03:45] filling in the first column. Let's say
+[03:46] you have 100 customers right now who
+[03:48] spend on average $1,000 with you, and
+[03:50] they make two purchases per year. That's
+[03:52] 200,000 per year total. Then I say,
+[03:55] "Now, what every business owner wants to
+[03:57] do is try to get more customers. So, if
+[03:59] we were to double your customers, which
+[04:01] is super hard and super expensive, then
+[04:04] yeah, we could go from 200K to 400K."
+[04:07] But then I go in for the kill. I break
+[04:08] out my calculator and I say, "Hey Mark,
+[04:10] if we only grow each of these areas 25%,
+[04:13] then 100 customers become 125 customers.
+[04:16] And if we can get them to spend $1,250
+[04:19] each instead of $1,000, and we can get a
+[04:21] third of them to make one additional
+[04:23] purchase a year, then the total gross is
+[04:25] $390,000.
+[04:27] In effect, we doubled the business by
+[04:29] only getting 25 more customers all
+[04:31] year." And then I close. "My job is to
+[04:33] help you get more customers, get them to
+[04:35] spend more, and get them to spend more
+[04:38] often." And that's how I landed my first
+[04:39] client for a whopping $35 an hour for
+[04:42] consulting, which is a far cry from the
+[04:44] 5,000 I now charge. But that's the power
+[04:47] of a mental model. You could take
+[04:48] something insanely complex like business
+[04:50] growth and reduce it down to just a few
+[04:53] things and then make better decisions
+[04:55] because of the simplicity of the mental
+[04:57] model. Now, every business owner I show
+[04:59] this mental model to immediately
+[05:01] understands that it's poor strategy to
+[05:03] overly focus just on new customer
+[05:04] acquisition. But until I show it to
+[05:06] them, they think growth equals getting
+[05:09] more customers. And then they neglect
+[05:11] the real leverage, which is purchase
+[05:13] size and frequency. And man, if you
+[05:14] really play with this model, then you
+[05:16] get an even better lesson, and it's that
+[05:18] true growth is not incremental, but it's
+[05:21] exponential because each number
+[05:22] multiplies off of every other number,
+[05:25] and that is the power of mental models.
+[05:26] You spend less thinking cycles, you make
+[05:29] better decisions, and you make those
+[05:30] decisions much faster. Now, by the end
+[05:33] of this video, I'll share with you
+[05:34] several other mental models to help you
+[05:36] make millions. But before we get there,
+[05:38] we need to really understand why mental
+[05:41] models are essential to your success in
+[05:43] business and in life. You think between
+[05:46] 12,000 and 60,000 thoughts per day. You
+[05:48] see between 1,000 to 3,000 ads just
+[05:51] before lunch, and there are 170,000 plus
+[05:54] drink orders that you can make at
+[05:55] Starbucks. Your brain cannot handle the
+[05:58] millions of inputs it receives on a
+[05:59] daily basis, so it shortcuts. And here
+[06:02] is a mental model I learned from
+[06:03] neurolinguistic programming to
+[06:05] illustrate these shortcuts. It's called
+[06:07] delete, distort, and generalize. Most
+[06:09] information you hear goes in one ear,
+[06:11] and it goes out the other. I want you to
+[06:13] think of all these YouTube videos that
+[06:14] you've watched. Now, how much of their
+[06:16] content could you really recall? And the
+[06:18] answer is probably less than 1%. See,
+[06:20] valuable information is only valuable to
+[06:22] the extent that you can recall it. And
+[06:24] if you can only recall part of the data
+[06:26] set, it can end in tragedy like when the
+[06:28] Hindenburg blimp exploded. They had most
+[06:30] of the data right, but they forgot to
+[06:32] factor in electrostatic discharge, which
+[06:34] caused an explosion that killed 36
+[06:36] people. So, your brain is prone to
+[06:38] delete key information. A mental model
+[06:41] protects you from this deletion. Now,
+[06:43] here's another question. How many times
+[06:45] have you argued with someone on a topic
+[06:46] that you were certain you were right on,
+[06:48] only for them to pull out the text
+[06:49] thread and show you that you literally
+[06:51] did not say what you were 100% certain
+[06:53] that you did say? You must not only
+[06:56] remember key information, you must
+[06:58] remember it accurately. And a proper
+[07:00] mental model provides the highest level
+[07:02] of accuracy. Your brain also tends to
+[07:04] generalize information as if there is no
+[07:06] such thing as nuance and variance. So,
+[07:08] if we know that you'll delete most
+[07:10] information from the irrelevant to the
+[07:12] important, and you'll distort realities
+[07:14] in ways that leave you blind to
+[07:15] opportunities, and you'll generalize to
+[07:18] the point of gross oversimplification,
+[07:21] then mental models work around these
+[07:22] limitations and beautifully, I might
+[07:24] add, if you have the right models and
+[07:26] you know how to use them. Like the
+[07:28] mental model of inversion, for example.
+[07:30] This is where you take existing strategy
+[07:31] of what to do, and you turn it inside
+[07:34] out. So, in sales, if the goal is to get
+[07:35] people to say yes, and the only
+[07:37] perspective you consider is how do I get
+[07:39] a yes, then you limit your creativity
+[07:41] significantly. But if you invert it and
+[07:44] say, "How do I give people a reason not
+[07:46] to say no?" you can get whole new
+[07:48] insights, which lead to whole new
+[07:50] strategies to leverage to get whole new
+[07:52] results. And this was the biggest
+[07:54] breakthrough of my sales career. See, me
+[07:56] and everyone else, we always focus on
+[07:57] the yes, how to get more yeses, how to
+[07:59] get more yeses. But when I started
+[08:01] asking, "How do I get someone to not say
+[08:02] no?" I thought more about why people say
+[08:04] no. And the number one reason people say
+[08:06] no is because of risk. People will buy
+[08:09] most often when there is no risk
+[08:10] involved. So, the more that I could
+[08:12] remove risk, the more that I could then
+[08:14] sell. So, then I asked myself this,
+[08:15] "What are the biggest risks?" And I
+[08:17] built a mental model that looks like
+[08:19] this. Here are the four risks. There's
+[08:20] money, there's time, there's belief, and
+[08:22] there's emotion. Take money. One way to
+[08:24] reduce risk is to only sell to people
+[08:26] who already have a lot of money. Another
+[08:28] way is to change the customer. Google
+[08:30] Search is free to you because you are
+[08:32] actually the product, and their real
+[08:34] customer is the advertiser. Time. The
+[08:36] longer it takes someone to do something,
+[08:38] the more ways that they can fail at it.
+[08:39] So, sell smaller outcomes through
+[08:41] shorter timelines. I made fortunes with
+[08:43] this. Belief. I always solve for how can
+[08:46] I make it impossible not to be believed,
+[08:49] and the main way is to provide lots of
+[08:50] useful and valuable information in
+[08:53] advance of asking for the sale. Emotion.
+[08:55] How do we remove as much fear as
+[08:57] possible, shame, rejection, failure,
+[08:59] uncertainty, regret? This is what we
+[09:01] really sell against. And the mental
+[09:03] model of inversion allowed me to do some
+[09:05] of the biggest launches in the industry
+[09:07] because I was leveraging value that was
+[09:09] invisible to my competitors. That's what
+[09:12] makes mental models so damn powerful,
+[09:14] especially when you pull from models
+[09:16] outside of your own industry. Like, take
+[09:19] Newton's law of inertia, for example.
+[09:21] Here's what it states. One, an object at
+[09:23] rest stays at rest, and two, an object
+[09:25] in motion stays in motion. How could
+[09:27] that help you in business? Well, here's
+[09:29] how I use it. I know getting my
+[09:31] customers to take the first step is
+[09:33] incredibly hard. So, I will devote
+[09:35] significantly more resources towards
+[09:37] that first step, and I won't get upset
+[09:39] when, despite the Herculean efforts, it
+[09:42] will still be tough to get people
+[09:43] started because I know the second part
+[09:46] of Newton's law of inertia, which states
+[09:48] an object in motion stays in motion. So,
+[09:51] if I can just get you buying, you'll
+[09:53] stay buying. The first sale is so damn
+[09:55] hard, but the next sale becomes so damn
+[09:58] easy. And once I got this, things that
+[10:00] previously didn't make much sense to me
+[10:02] now made all of the sense in the world.
+[10:04] The guy who doesn't own a watch is much
+[10:06] harder to sell a watch to than the guy
+[10:08] who owns 14 watches. And the more
+[10:10] Ferraris that someone buys, the more
+[10:12] Ferraris that they'll want to buy. A
+[10:15] buyer in motion stays in motion. So,
+[10:17] work unbelievably hard to get that first
+[10:19] sell because then the second and
+[10:21] subsequent sells become child's play.
+[10:23] I've pulled in mental models from
+[10:25] psychology, biology, economics, and even
+[10:27] from the Upanishads, which is where you
+[10:29] should start with existing mental models
+[10:32] from other people. Then you can modify
+[10:33] them to use specifically, and eventually
+[10:36] you can even create your own unique
+[10:38] ones. I'll show you how by first
+[10:40] starting with what I think are the most
+[10:41] important existing mental models to make
+[10:44] millions with. First principles. Most
+[10:46] people reason by analogy, attempting to
+[10:48] solve current problems by comparing them
+[10:50] to past experiences. And unfortunately,
+[10:52] this roots you only in existing reality,
+[10:54] which is significantly limiting. You're
+[10:56] reasoning from top-down here, comparing
+[10:58] an already existing thing to what you
+[11:00] want to achieve. First principles
+[11:02] reasons from the bottom-up instead by
+[11:04] asking, what are the fundamental,
+[11:06] undeniable truths about the situation?
+[11:09] Let's say for example that you want to
+[11:10] make a million dollars per year in your
+[11:12] business. The only two things you really
+[11:14] truly need to do this are customers and
+[11:16] product. And there are a lot of ways to
+[11:18] a million. You could sell a thousand
+[11:20] people a thousand-dollar product, or you
+[11:22] could sell a hundred people a ten
+[11:23] thousand-dollar product, or you could
+[11:25] sell ten thousand people a hundred
+[11:26] dollar product. Now, most people don't
+[11:28] first principle a million dollars.
+[11:30] Instead, they look at successful people
+[11:31] and compare by analogy. They say, "Oh,
+[11:33] because Grant Cardone is in your face,
+[11:36] then I should be in your face, too." Or
+[11:38] because Gary Vee says post a billion
+[11:40] times a day, I should be posting
+[11:42] everything I do from brushing my teeth
+[11:44] to going to the bathroom. Or you say,
+[11:45] "Oh, Dan Martell is Canadian, so maybe I
+[11:47] should move to Canada." But first
+[11:48] principle says if I want to make a
+[11:50] million, I need only the right
+[11:51] combination of customer and product, and
+[11:53] that's it. And the more you think along
+[11:55] these lines, the more you can start to
+[11:57] see how possible it really is to get to
+[11:59] a million from a single deal. One deal
+[12:01] that makes a million dollars. See, there
+[12:03] are arbitrage plays right now all over
+[12:05] where if you just move one resource from
+[12:07] one location to another, you could
+[12:09] actually make a million dollars. Brad
+[12:11] Jacobs, author of How to Make a Few
+[12:12] Billions, made his first big fortune
+[12:14] this way. He bought oil in future
+[12:16] markets of New York and Chicago, and
+[12:18] simultaneously sold them in physical
+[12:21] cash markets of Houston and London.
+[12:24] Richard Branson used first principles to
+[12:26] launch Virgin Atlantic. While everyone
+[12:28] else would think, "Oh my god, it's got
+[12:29] to cost hundreds of millions to start an
+[12:31] airline," Branson said, "What's the
+[12:34] least resources needed to make that
+[12:35] happen?" And it turns out you only need
+[12:38] one jet. And could you get that jet with
+[12:40] zero upfront cost? Yes, you could lease
+[12:42] it. And then could you sell the tickets
+[12:44] before the first lease payment was due?
+[12:46] Yes, you actually could. So, Branson was
+[12:48] able to launch an airline with no money
+[12:50] upfront and be cash flow positive within
+[12:52] the first month because of first
+[12:54] principles thinking. Eisenhower matrix.
+[12:57] During World War II, it's said that
+[12:59] Dwight Eisenhower smoked a hundred
+[13:00] cigarettes a day and drank 24 cups of
+[13:03] coffee. Freaking legendary. And because
+[13:05] he was overwhelmed, he had to come up
+[13:07] with a way to prioritize what to do and
+[13:09] when to do it, aka the mental model
+[13:11] called the Eisenhower decision matrix. I
+[13:13] meet with my EA pretty much every day,
+[13:15] and he's trained to filter all decisions
+[13:17] and priority into one of four buckets.
+[13:19] For important and urgent tasks, these
+[13:22] are the ones that he puts on me to do.
+[13:24] For important but not urgent tasks, he
+[13:26] schedules the time for when it needs to
+[13:27] be done. For not important but urgent
+[13:30] tasks, he doesn't even bring them to me.
+[13:32] He delegates them, so I don't even know
+[13:34] they exist, and they just get done. And
+[13:37] for not important, not urgent tasks, he
+[13:39] just throws them away. And I love this
+[13:41] mental model so much because every
+[13:43] decision can be filtered into either do,
+[13:46] decide, delegate, or delete. And how you
+[13:49] decide is based on just two factors, the
+[13:51] urgency of the task and its importance.
+[13:54] Charlie Munger's preparation model. One
+[13:56] of the most profound things I've ever
+[13:57] heard in business was when Charlie
+[13:59] Munger said, "The will to prepare is
+[14:02] better than the will to win." Winning is
+[14:04] an outcome, which is not totally within
+[14:06] your control, but preparation is a
+[14:08] process, and it's one that you can
+[14:11] control. Winning can create arrogance,
+[14:13] and you can win a lot by short-term
+[14:15] focusing on tactics, but that type of
+[14:17] winning actually causes much bigger
+[14:19] losses in the future. But if you
+[14:21] optimize for preparation, then whether
+[14:23] you win tomorrow or you win next week is
+[14:26] of little consequence because over time
+[14:28] preparation will cause the largest wins
+[14:30] to occur as a byproduct, while bypassing
+[14:33] the ignorance factor. See, the will to
+[14:35] win makes you chase shortcuts and hurts
+[14:37] emotionally when you lose, and makes you
+[14:39] act desperate to win even at great cost
+[14:42] to your own well-being. But the will to
+[14:44] prepare puts the focus on building
+[14:46] skills, improving judgments, minimizing
+[14:49] risks and mistakes, and quietly stacking
+[14:51] advantages. And it's one of the four
+[14:52] line items in Munger's model for
+[14:54] preparation alongside these other three.
+[14:56] Number one, become a lifelong learner.
+[14:58] Learning is valuable for its own sake.
+[15:00] Two, develop fluency in mental models
+[15:03] across multiple disciplines, which is
+[15:05] what this video is all about, of course.
+[15:07] And number three, ask why, why, why,
+[15:09] why, why all the time. Now, we do this
+[15:11] as kids, and then we forget as we get
+[15:13] older. And Steve Jobs was a legend at
+[15:15] asking why. Other computers were ugly
+[15:17] industrial gray, and Jobs asked, "Why
+[15:18] can't we make it also look cool?" Other
+[15:21] phones used styluses and keyboards to
+[15:23] interact with the screens, and Jobs
+[15:24] asked, "Why can't we make it so easy to
+[15:26] use that a stylus or keyboard isn't
+[15:29] required?" And what about retail stores?
+[15:31] "Why would Apple's have to look like
+[15:33] every other tech store that has ever
+[15:34] existed?" Hmm.
+[15:36] Many times we do things in business just
+[15:37] because that's the way that it's always
+[15:40] been done. But many times there is no
+[15:42] real logic to the way it's been done.
+[15:43] One time I asked, "Why can't we just
+[15:46] pitch for the entire webinar?" And the
+[15:47] result of that question produced
+[15:49] millions and millions of dollars when I
+[15:51] started doing my famous objection
+[15:53] smashing webinars. Here are seven more
+[15:56] mental models that I use. Number one,
+[15:57] second-order thinking. What is the
+[15:59] consequence of the consequence of my
+[16:01] action? If a gold rush occurs, shovels
+[16:04] become more in demand. Digging gold is
+[16:06] harder than selling shovels. Number two,
+[16:08] Occam's razor. If multiple options seem
+[16:10] viable, the one with the fewest
+[16:12] unnecessary assumptions is usually
+[16:15] right. So, for the moon landing to be
+[16:16] fake, 400,000 people would have to have
+[16:18] co-conspired. That seems more impossible
+[16:21] than actually putting a man on the moon.
+[16:24] Number three, map is not the territory.
+[16:26] A mental model is a map, and a map isn't
+[16:29] fully representative of reality. Mental
+[16:31] models, like anything else, have their
+[16:32] limitations, of course. So, you must
+[16:34] learn when to use what map, and get
+[16:36] better at reading that map over time.
+[16:39] Number four, velocity versus speed.
+[16:41] Speed is how fast you go, velocity is
+[16:43] how fast you go in the right direction.
+[16:45] So, optimize for velocity, not for
+[16:47] speed. Number five, theory of
+[16:49] constraints. You can only go as fast as
+[16:51] your biggest constraint. So, seek to
+[16:52] remove your limits, and automatically
+[16:55] your throughput will increase. Number
+[16:57] six, game theory. Knowing how people
+[17:00] make decisions when their success
+[17:01] depends on the choices of others. I've
+[17:03] made millions basing my strategy counter
+[17:06] to how predictable my competition
+[17:08] strategy always is. Number seven,
+[17:10] activation energy. Seek to find the
+[17:12] minimum amount of energy required to
+[17:14] start a task. I started doing one
+[17:16] push-up before each meal to jump-start
+[17:18] my exercise routine again. Far easier
+[17:21] and more effective than using willpower
+[17:24] is using the principle of activation
+[17:26] energy. Now, here's how you build your
+[17:28] own mental models. I want you to take a
+[17:29] look at this mental model I made that
+[17:32] has sold over 250 million dollars worth
+[17:34] of products online. I built it the same
+[17:36] way that I build all my models, with a
+[17:38] grid that looks like this. The first
+[17:40] thing I ask is what are the four most
+[17:41] important forces that make this thing
+[17:43] work? And it doesn't always end up being
+[17:45] four, and over time I might have to
+[17:47] change one of these forces because, you
+[17:49] know, I'm not perfect, but it's a good
+[17:52] starting point. Think of your key forces
+[17:54] as pillars that hold everything up, or
+[17:57] the this must exist or nothing works
+[17:59] pieces. And then for each force, break
+[18:02] it down into elements. Ask yourself,
+[18:04] what actually makes this force work?
+[18:06] Think in components, think in behaviors,
+[18:08] think in mechanisms, and think in
+[18:10] levers. So, for my webinar
+[18:12] introductions, the four elements are
+[18:14] hook, pain, gain, and position.
+[18:17] Essentially, I have to hook your
+[18:18] attention, so you know the stakes and
+[18:20] are fully committed to the webinar. And
+[18:22] then I have to address the problems
+[18:23] you're facing, and then I have to show
+[18:25] you what life could be like once those
+[18:27] problems are solved. Then I adjust the
+[18:30] problems you're facing, then I show you
+[18:31] what life could be like once those
+[18:33] problems are solved, and then I position
+[18:35] myself to be the catalyst to make that
+[18:38] happen. I know that if I do just these
+[18:40] four things in the beginning of my
+[18:41] webinar, and I don't do anything else,
+[18:43] then I'm solid. And the result is it's
+[18:45] easier to script, and the webinar
+[18:47] converts much better. Now, remember, it
+[18:49] doesn't have to be exactly four forces
+[18:51] or four elements, and some sections
+[18:53] might overlap, and you can and you will
+[18:56] revise later. But because you are
+[18:57] starting to drill down to first
+[18:59] principles, you will sharpen your focus
+[19:01] more to get better insights, and you'll
+[19:03] be able to make action taking easier.
+[19:06] And you can and will revise later. But
+[19:07] because you are starting to drill down
+[19:09] to first principles, you will sharpen
+[19:11] your focus more to get better insights,
+[19:14] and you'll be able to take action easier
+[19:16] because now you're playing off a map
+[19:18] instead of just whatever the hell comes
+[19:20] to your mind. So, pick a topic that you
+[19:22] want to smash it with. Sales, parenting,
+[19:24] fitness, whatever. And then ask
+[19:25] yourself, "What are the four most
+[19:27] important forces that determine success
+[19:29] here?" And then for each force, what are
+[19:32] the four key elements that make it work?
+[19:34] And then look at your grid and sanity
+[19:36] check it. Where am I weak? What am I
+[19:38] missing? What did I oversimplify? And
+[19:40] over time, keep refining the map, and
+[19:43] before you know it, you'll have a model
+[19:44] so damn powerful, others will pay you
+[19:47] large sums of money just to walk them
+[19:49] through it. Now, if you study my
+[19:50] webinars, you'll see everyone is
+[19:52] actually a mental model. Like this
+[19:55] webinar here that generated over $8
+[19:56] million for the client that I wrote it
+[19:58] for, scout, source, sell. I show how to
+[20:01] scout products on Amazon that have the
+[20:03] least likely risk of failing. I then
+[20:05] show how to source them as an authorized
+[20:07] reseller, and then how to leverage
+[20:09] Amazon to generate the most revenue with
+[20:12] those products. For my private label
+[20:14] Amazon sellers who were looking to
+[20:16] expand their product line, I taught this
+[20:18] mental model on a webinar. And every
+[20:20] time I ran this webinar, it generated
+[20:22] six figures. The model was simple.
+[20:24] Locate high-demand complementary
+[20:26] products, test them by providing
+[20:28] consistent daily sales over 2 weeks, and
+[20:30] optimize that initial conversion rate.
+[20:32] And if you did this, you have the
+[20:33] highest chance of launching a new
+[20:35] private label product on Amazon that
+[20:37] will be a big hit. So, there you have
+[20:39] it. Mental models are a billionaire's
+[20:41] best friend, and they should be yours,
+[20:43] too. What are some of your favorite
+[20:45] mental models? Share them below this
+[20:47] video, and I'll see you on the next one.

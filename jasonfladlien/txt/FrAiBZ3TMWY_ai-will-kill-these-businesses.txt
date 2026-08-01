@@ -1,0 +1,355 @@
+AI Will Kill These Businesses
+https://www.youtube.com/watch?v=FrAiBZ3TMWY
+Language: English (auto-generated) (en)
+Generated: yes
+
+[00:00] It's the summer of '77 and Bobby Fischer
+[00:02] is hiding out in Pasadena, California,
+[00:04] windows covered in tinfoil to block the
+[00:06] Russian and Israeli spies he believes
+[00:08] can control his mind to the fillings in
+[00:10] his teeth. He's still the strongest
+[00:12] chess player in the world, even though
+[00:14] he hasn't played a game in 5 years, and
+[00:16] his only real interaction with the
+[00:17] outside world is through the letters
+[00:19] that he writes, one of which is to
+[00:21] computer scientist Hans Berliner. Now,
+[00:24] in one of these letters, Fischer
+[00:25] expresses an interest in computer chess
+[00:28] and thinks maybe there's some money in
+[00:29] it, even. So, he asked Berliner for
+[00:31] help, and next thing you know, he
+[00:33] sneaked [music] into Cambridge,
+[00:34] Massachusetts, to play three games
+[00:36] against an MIT-developed computer
+[00:38] program called
+[00:41] Fischer crushes the machine and
+[00:43] criticizes it and calls it, quote, "a
+[00:45] piece of junk." He then disappears again
+[00:48] and doesn't play another game for 15
+[00:50] more years. Meanwhile, [music] chess
+[00:52] computers get better, and in 1997, IBM's
+[00:56] Deep Blue defeats world champion Garry
+[00:57] Kasparov. "In certain kinds of
+[00:59] positions, the computer sees so deeply
+[01:02] that it plays like God," Kasparov said
+[01:04] after his defeat, which was a far cry
+[01:06] from 10 years prior when Kasparov
+[01:08] claimed no chess computer could ever
+[01:11] beat me. And now, no human can beat the
+[01:13] top computer in chess. Hasn't been done
+[01:15] since 2005. We don't even try anymore.
+[01:18] And what happened in chess with AI will
+[01:20] happen in business. We are right now
+[01:23] between the '87 Kasparov era of no AI
+[01:26] can replace me and the '97 AI is God
+[01:29] timeline. And one day soon, perhaps,
+[01:31] we'll be in the 2005 era, where you
+[01:33] don't even try to beat AI. You don't try
+[01:35] to outwrite it, you don't try to outcode
+[01:36] it, you don't try to outthink it.
+[01:38] Instead, just like chess, you use it for
+[01:40] preparation to help you outvalue other
+[01:43] businesses who are also armed to the
+[01:45] teeth with AI. In this video, I'll show
+[01:47] you what you need to do now so you can
+[01:49] get ahead of the AI curve. I'll show you
+[01:51] how to start a business with it if you
+[01:53] have no business, and I'll show you how
+[01:55] how scale an existing business to the
+[01:57] moon with AI. I'm going to give you
+[01:58] specific action steps to take and I'll
+[02:00] lay everything out clear and free for
+[02:02] you because the only people who
+[02:05] shouldn't use AI are your enemies and
+[02:07] competitors. But you, you should be
+[02:09] running like your hair is on fire to
+[02:11] master this because the upside is
+[02:12] billions of dollars. My name's Jason
+[02:14] Fladlien. I'm the best-selling author of
+[02:15] the book One to Many. I've done launches
+[02:18] that have hit $9.8 million in eight
+[02:19] days. I've crushed other launches that
+[02:21] have done $57 million in 226 days. I
+[02:24] consulted for legends like Alex Hormozi
+[02:27] and billion-dollar companies like Zoom.
+[02:30] These days, I work with a small group of
+[02:32] seven, eight, nine-figure companies
+[02:34] helping them get to the next level and
+[02:37] using AI to do it. How we're going to
+[02:38] get there with you is with three key
+[02:40] moves that I'm going to share in this
+[02:41] video. And then at the end of the video,
+[02:43] I'm going to share with you insights on
+[02:44] how I'm optimistic about a human-plus-AI
+[02:47] future. And I think this philosophy will
+[02:49] help many of you clear up some internal
+[02:51] friction you have right now that is
+[02:52] getting in the way of you using AI to
+[02:54] improve your business and upgrade your
+[02:56] personal life. You ready? Let's start
+[02:58] with move number one. Every business
+[03:00] should be treated as a new business.
+[03:02] Listen, everyone is using AI in their
+[03:04] business right now, right? Everyone?
+[03:05] [music]
+[03:06] Nah, son.
+[03:07] It's not even close. 84% of the world
+[03:11] has never even used generative AI. Only
+[03:13] 0.3% have ever paid for an AI
+[03:16] subscription and only one out of 2,500
+[03:19] people have ever used it to even code.
+[03:21] This is the greatest business technology
+[03:23] to ever exist. And yet most businesses
+[03:26] are slow to adapt it because change
+[03:28] sucks. I'll show you what to do to
+[03:30] integrate AI into your business here in
+[03:31] a second. But first, we need to set the
+[03:33] proper context. And for that, a
+[03:35] question. If you had to create a new
+[03:37] business that put your existing business
+[03:39] out of business, how would you do it?
+[03:41] This perspective shift is key because
+[03:43] that's what an AI-first business is
+[03:45] doing as we speak right now. Some hot
+[03:46] young upstart that doesn't have
+[03:48] operational drag, that doesn't have to
+[03:50] change an existing policy or retrain a
+[03:53] workforce on AI is starting with a clean
+[03:57] slate and a vision and zero baggage. So,
+[04:00] disrupt yourself before they disrupt
+[04:02] you. And this is going to be hard cuz
+[04:04] you're going to have to fire people. Not
+[04:06] because AI is replacing them, because
+[04:08] they won't integrate AI into the
+[04:10] day-to-day tasks. Listen, I think it's
+[04:12] going to be a long time before AI will
+[04:14] truly replace most jobs, but the
+[04:15] baseline of expected productivity is
+[04:18] going to increase. The average employee
+[04:19] is going to be expected to 10x their
+[04:21] output just to stay competitive. [music]
+[04:23] And some employees don't understand
+[04:25] this. Some of them will not use AI.
+[04:28] Other employees, you don't have to tell
+[04:29] them. They already are using AI. So, the
+[04:32] ones that aren't, you have to let them
+[04:34] go. And then only onboard the talent who
+[04:36] is already using AI. And I This is
+[04:38] harsh, I get it. And if businesses were
+[04:40] summer camp, we'd all sing Kumbaya. But
+[04:43] the marketplace demands the most value
+[04:45] for the least amount of money. And an
+[04:47] AI-first company is poised to provide
+[04:50] that value. So, if you had to launch a
+[04:51] net new business today, how would you do
+[04:53] it? Then do it. Put yourself out of
+[04:55] business before somebody else does. Now,
+[04:57] here's the good news. It only take you
+[04:58] 45 minutes a day for a month to get
+[05:01] cooking. Once you understand the second
+[05:02] key move, the first 20 hours. Check out
+[05:05] this TED Talk. It has 42 million views
+[05:07] and the concept is simple, 20 hours.
+[05:09] [music]
+[05:09] Josh Kaufman discovered that for most
+[05:11] skills, you can get to 90% proficient in
+[05:15] only 20 hours, which is 45 minutes a day
+[05:18] for a month. Meaning you can get ahead
+[05:20] of 90% of the business world if you just
+[05:23] put in 20 focused hours. But here's what
+[05:26] will prevent you, the frustration
+[05:27] barrier. Most people can't get over it.
+[05:30] See, they start something, they quickly
+[05:32] realize that they suck terribly at it,
+[05:34] and then they quit. And guess what?
+[05:36] You're going to suck, too. But you only
+[05:37] have to suck for about 10 hours. And
+[05:39] then you can be mediocre for 5 more
+[05:41] hours after that. And in the last 5
+[05:44] hours, you will become very proficient.
+[05:46] So, when I started having AI try to
+[05:48] write my email copy, for example, I was
+[05:50] nonplussed. It spit out some
+[05:51] limp-wristed drivel that couldn't sniff
+[05:54] the panties of the emails that I could
+[05:55] write. It didn't matter that it could do
+[05:57] it in 1/100 of the time because it
+[05:59] wouldn't get 1/1000 of the result. But,
+[06:02] I stuck with it. Every output it gave
+[06:04] me, I'd find a weak part in it, and then
+[06:06] I would update my prompt, and I would
+[06:07] try it again. So, with AI, you must
+[06:10] first slow down in order to speed up
+[06:12] because after the 10 hours of prompting,
+[06:15] audit, isolate weakness, reprompt, I
+[06:17] finally had something that was pretty
+[06:19] freaking good. Here are three ways I
+[06:20] advise companies when it comes to
+[06:22] integrating AI. Number one, optimize the
+[06:25] existing. Have everyone screen record
+[06:27] the most important task they do, and
+[06:29] then feed the recording into AI, have it
+[06:31] list out step-by-step every action taken
+[06:34] per task, and then sit down
+[06:36] >> [music]
+[06:36] >> and determine for each task, A, can AI
+[06:39] do it completely? B, can an AI assisted
+[06:41] with a human do it? C, must only a human
+[06:45] be able to do it? You're going to find
+[06:46] 90% of tasks can either be automated by
+[06:48] AI or improved with the help of AI. No
+[06:50] step on its own will feel that
+[06:52] remarkable, but when you add them all
+[06:53] together, the result will be a miracle.
+[06:55] Number two, create net new. Only add to
+[06:58] your plate once you've optimized for
+[07:00] what exist. Take a look at your system
+[07:02] and first ask, what can AI do that is
+[07:03] 100% autonomous that will add more value
+[07:06] to what my business already does? Often,
+[07:09] we don't do things in business not
+[07:10] because we aren't aware of them. We
+[07:12] typically know the right strategy, but
+[07:15] we don't execute on it because we simply
+[07:17] don't have the capacity for it. So, by
+[07:20] freeing up capacity in that first step,
+[07:22] automating the existing processes, then
+[07:25] we have new capacity to add net new to
+[07:28] the business. And we should make the net
+[07:31] new AI first net new. And then the third
+[07:34] move, use it as a strategic advisor. The
+[07:36] AI can be an unbelievably great coach.
+[07:38] And all the greats rely on coaching, but
+[07:40] you have to put a leash on your AI
+[07:41] because it can confidently tell you the
+[07:43] wrong answer as quick as it can tell you
+[07:44] the right one. So, I recommend an AI
+[07:46] with human in the loop approach. Find a
+[07:48] great coach out there that is also great
+[07:50] with AI and have them use AI combined
+[07:53] with their expertise to help you improve
+[07:55] your business. You should already have a
+[07:57] business advisor. The right one always
+[08:00] makes a great business even better, but
+[08:02] right now coaching is even more valuable
+[08:04] than ever before as a long as you have a
+[08:07] coach who also correctly can use AI.
+[08:09] There's also another play here, one that
+[08:11] I would normally not recommend by the
+[08:12] way, but AI allows for the exception. I
+[08:15] call it the AI side hustle. In almost
+[08:18] every scenario, you should find one
+[08:19] thing to do and only do that. The cost
+[08:21] to divert your attention across more
+[08:23] than one thing is often too high. The
+[08:26] return you get at being phenomenal at a
+[08:28] single thing is usually a 100x higher
+[08:31] than being really good at two different
+[08:32] things most of the time. I think AI is
+[08:34] the exception. Let's run some numbers.
+[08:36] If you got 12 businesses to pay you 8K a
+[08:38] month to AI their business, that's over
+[08:41] a million dollars a year and almost all
+[08:43] of that could be net profit to you.
+[08:45] Remember how most businesses don't like
+[08:48] to change even when it comes to the
+[08:50] hottest technology of all time with AI?
+[08:52] Well, those that don't change will
+[08:53] happily pay others to install it for
+[08:55] them, especially boomer businesses. Did
+[08:58] you know that boomers actually control
+[08:59] the most money in the economy right now,
+[09:02] but they are also the most change
+[09:04] resistant. One reason why is cuz they're
+[09:06] old dogs and they don't want to learn
+[09:07] new tricks and another reason why is
+[09:09] they're nearly at the age of retirement.
+[09:11] Innovation is no longer high on their
+[09:12] list, but a killer offer is still a
+[09:14] killer offer. So, if you go to these
+[09:16] businesses and you offer to A automate
+[09:18] existing tasks with AI, B add net new
+[09:20] capacities to their business be their AI
+[09:23] advisor, they'll pay premium rates for
+[09:25] the services. Like businesses who used
+[09:27] to pay $50,000 for a basic website. Now,
+[09:29] this is a temporary market exploit. In 5
+[09:31] years or less, the play probably won't
+[09:33] exist anymore because an AI company is
+[09:35] going to make this point and click for
+[09:37] any business to install AI at some
+[09:39] point. But until then, this is an
+[09:41] opportunity with a ton of juice for it
+[09:43] squeeze. And you can double dip, too.
+[09:45] Every technology you build in-house for
+[09:47] your business, consider it also as an
+[09:49] asset that you can install into other
+[09:52] businesses. This makes it even easier to
+[09:54] get your 20 hours in for whatever AI
+[09:56] specific thing you want to get
+[09:57] proficient at. And then the better you
+[09:59] get at business, the better you can have
+[10:01] AI impact your personal life. So that
+[10:03] leads us to our last point. Should you
+[10:05] fear AI? I think you should fear not
+[10:06] using AI even more. Let me teach you a
+[10:08] thinking exercise that should help ease
+[10:10] any AI anxieties you may have. See, when
+[10:12] dealing with any uncertainty, start with
+[10:14] worst-case scenario. If AI is truly the
+[10:16] end of times, then my friend, what can
+[10:18] be done? Maybe pray more? But hey, you
+[10:21] should be praying more anyway.
+[10:22] But to fear what you can't change is a
+[10:24] waste of energy. Now, let's say AI is an
+[10:26] apocalyptic level, but merely black
+[10:28] plague level of destruction. Well, then
+[10:30] what can you do? Well, you do what you
+[10:32] can to survive and leave the rest to
+[10:34] providence. If you get through it, then
+[10:37] on the other side is a renaissance. The
+[10:39] black plague caused massive labor
+[10:41] shortage, which increased wages and
+[10:44] broke apart a socio-economic structure
+[10:48] that resulted in the greatest economic
+[10:50] upturn and mobility in history. The loss
+[10:52] of life from the plague put even more
+[10:54] value on the expression [music] of
+[10:55] living, which then translated into some
+[10:57] of the greatest masterpieces of art
+[10:59] we've ever seen. So if it is plague
+[11:01] level with AI and you die, well, you're
+[11:03] going to die anyway. But if you survive,
+[11:06] you will likely see a golden era post AI
+[11:08] black plague. And these are just if
+[11:10] things go bad scenarios. What if they go
+[11:11] really good and AI ends up solving
+[11:13] cancer or figuring out better, cleaner
+[11:16] energy solutions and allows us to find
+[11:18] more life and live it inside of our
+[11:20] purpose. That would be freaking cool.
+[11:22] But I doubt it plays out that way,
+[11:23] either. It'll probably play out similar
+[11:25] to the internet. See, some people
+[11:26] thought the internet would either ruin
+[11:27] society or completely change the world
+[11:30] for the better, but it's mostly been cat
+[11:32] pics and memes. And AI is probably going
+[11:35] to run the same playbook, opportunity
+[11:36] mixed with difficulty. If it offers up
+[11:38] more opportunity, great. Master
+[11:40] leverage, and then you'll get a bigger
+[11:42] reward. If it offers up more difficulty,
+[11:44] great. Learn to manage difficult. That's
+[11:47] a super high-value skill in any
+[11:48] circumstances. I look at AI like this.
+[11:51] If I can use it to free up my time from
+[11:52] staring at a screen and be more
+[11:54] connected to the real world, have more
+[11:56] dinners with family, hikes with friends,
+[11:58] visit [music] more various beautiful
+[11:59] locations around the world, well then my
+[12:02] friend, that's a future I want to be a
+[12:03] part of.
